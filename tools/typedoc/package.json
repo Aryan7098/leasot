@@ -1,0 +1,10 @@
+{
+  "name": "leasot-docs",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Isolated typedoc toolchain: typedoc needs the TypeScript 6 JS API, which TypeScript 7 does not provide",
+  "devDependencies": {
+    "typedoc": "^0.28.20",
+    "typescript": "~6.0.3"
+  }
+}
