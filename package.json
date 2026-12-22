@@ -40,6 +40,11 @@
     "typescript": "^7.0.2",
     "typescript-build": "npm:typescript@^7.0.2"
   },
+  "overrides": {
+    "typedoc": {
+      "typescript": "$typescript"
+    }
+  },
   "engines": {
     "node": ">=26"
   },
