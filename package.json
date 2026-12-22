@@ -36,8 +36,7 @@
     "rimraf": "^6.1.5",
     "should": "^13.2.3",
     "tsx": "^4.23.16",
-    "typedoc": "^0.28.20",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "typescript-build": "npm:typescript@^7.0.2"
   },
   "engines": {
@@ -74,7 +73,7 @@
   "scripts": {
     "build": "node node_modules/typescript-build/bin/tsc -p tsconfig.json",
     "clean": "rimraf docs dist",
-    "docs": "typedoc src/index.ts src/definitions.ts",
+    "docs": "npm install --prefix tools/typedoc --ignore-scripts --no-fund --no-audit --no-package-lock && node tools/typedoc/node_modules/typedoc/bin/typedoc src/index.ts src/definitions.ts",
     "predocs:publish": "npm run release:prepare",
     "prettier": "prettier --write src/ tests/",
     "prettier-check": "prettier --check src/ tests/",
